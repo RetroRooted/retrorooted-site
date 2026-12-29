@@ -13,15 +13,15 @@
   <meta property="og:description" content="Remember the games that kept you up past bedtime? Catch a Daily Rewind, watch classic games and join Eddie for Sunday streams.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://retrorooted.com/">
-  <meta property="og:image" content="https://retrorooted.com/assets/retro-share.jpg">
+  <meta property="og:image" content="https://retrorooted.com/assets/rewind-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="RetroRooted arcade cabinet against a pixel sunset. The past plays on.">
+  <meta property="og:image:alt" content="RetroRooted tree and television over a pixel-art sunset. The past plays on.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/rr.svg" type="image/svg+xml">
   <link rel="preload" href="assets/display.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="hub.css">
-  <script src="hub.js" defer></script>
+  <link rel="stylesheet" href="hub.css?v=2">
+  <script src="hub.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,17 +35,20 @@
   <symbol id="rewind-icon" viewBox="0 0 24 24"><path d="M23 3v18l-11-9v9L1 12l11-9v9z"/></symbol>
 </svg>
 <header class="wrap top" id="top">
-  <a class="brand" href="#top"><img src="assets/Original_RetroRooted_Logo.png" width="1536" height="784" alt="RetroRooted"></a>
+  <a class="brand" href="#top" aria-label="RetroRooted home"><span class="bars"></span>RetroRooted</a>
   <nav aria-label="Main"><a href="#rewind">Daily Rewind</a><a href="#channels">Channels</a><a href="#schedule">Schedule</a></nav>
   <a class="button live" href="https://www.twitch.tv/retrorooted"><svg aria-hidden="true"><use href="#twitch"/></svg>Watch on Twitch</a>
 </header>
 <main class="wrap" id="main">
   <section class="hero" aria-labelledby="title">
-    <img class="scenery" src="assets/arcade.png" alt="" width="600" height="230" fetchpriority="high">
+    <img class="scenery" src="assets/roots.png" alt="" width="620" height="246" fetchpriority="high">
+    <div class="identity" aria-hidden="true">
+      <img src="assets/Original_RetroRooted_Logo.png" width="1536" height="784" alt="">
+    </div>
     <div class="intro">
-      <div class="eyebrow"><span class="bars"></span>RetroRooted</div>
+      <div class="eyebrow">Keeping gaming history alive</div>
       <h1 id="title">The past<br><em>plays on.</em></h1>
-      <p>Classic games, forgotten favorites and the occasional spectacular fail. Grab a controller and join Eddie.</p>
+      <p>I’m Eddie. From Power Pad races to Mario Kart rematches, these are the games I keep coming back to.</p>
       <a class="button primary" href="#rewind"><svg aria-hidden="true"><use href="#play"/></svg>Watch Daily Rewinds</a>
     </div>
   </section>
@@ -62,22 +65,38 @@
       <a class="link" href="https://www.youtube.com/@retro_rooted/shorts">All Shorts on YouTube <svg aria-hidden="true"><use href="#out"/></svg></a>
     </div>
     <div class="episodes">
-      <a class="episode" href="https://www.youtube.com/shorts/oIZQFE4Ln8A">
-        <div class="cover"><img src="assets/stadium.png" width="200" height="108" alt=""><span>0:56</span><svg aria-hidden="true"><use href="#play"/></svg></div>
+      <article class="episode">
+        <div class="cover" data-clip="assets/previews/stadium.mp4" data-game="Stadium Events">
+          <img src="assets/previews/stadium.jpg" width="640" height="480" alt="Stadium Events episode still">
+        </div>
         <div class="meta">NES <span>·</span> Stadium Events</div>
-        <h3>How did a track meet become a rare collectible?</h3>
-      </a>
-      <a class="episode" href="https://www.youtube.com/shorts/ebvl-Ult8OA">
-        <div class="cover"><img src="assets/power.png" width="200" height="108" alt=""><span>0:59</span><svg aria-hidden="true"><use href="#play"/></svg></div>
+        <h3><a href="https://www.youtube.com/shorts/oIZQFE4Ln8A">How did a track meet become a rare collectible?
+          <span class="watch"><svg aria-hidden="true"><use href="#youtube"/></svg> Watch on YouTube · 0:56 <svg aria-hidden="true"><use href="#out"/></svg></span>
+        </a></h3>
+      </article>
+      <article class="episode">
+        <div class="cover" data-clip="assets/previews/mega.mp4" data-game="Mega Man X2">
+          <img src="assets/previews/mega.jpg" width="640" height="480" alt="Mega Man X2 episode still">
+        </div>
         <div class="meta">SNES <span>·</span> Mega Man X2</div>
-        <h3>Mega Man X2 turns 32</h3>
-      </a>
-      <a class="episode" href="https://www.youtube.com/shorts/0JaCKkHIeh4">
-        <div class="cover"><img src="assets/racing.png" width="200" height="108" alt=""><span>0:38</span><svg aria-hidden="true"><use href="#play"/></svg></div>
+        <h3><a href="https://www.youtube.com/shorts/ebvl-Ult8OA">Mega Man X2 turns 32
+          <span class="watch"><svg aria-hidden="true"><use href="#youtube"/></svg> Watch on YouTube · 0:59 <svg aria-hidden="true"><use href="#out"/></svg></span>
+        </a></h3>
+      </article>
+      <article class="episode">
+        <div class="cover" data-clip="assets/previews/kart.mp4" data-game="Mario Kart 64">
+          <img src="assets/previews/kart.jpg" width="640" height="480" alt="Mario Kart 64 episode still">
+        </div>
         <div class="meta">Nintendo 64 <span>·</span> Mario Kart 64</div>
-        <h3>The game that tested friendships</h3>
-      </a>
+        <h3><a href="https://www.youtube.com/shorts/0JaCKkHIeh4">The game that tested friendships
+          <span class="watch"><svg aria-hidden="true"><use href="#youtube"/></svg> Watch on YouTube · 0:38 <svg aria-hidden="true"><use href="#out"/></svg></span>
+        </a></h3>
+      </article>
     </div>
+    <details class="credits">
+      <summary>Preview credits</summary>
+      <p>Excerpts from RetroRooted’s Daily Rewind episodes. Stadium Events gameplay recorded by JagOfTroy for <a href="https://longplays.org/infusions/longplays/longplays.php?cat_id=15&amp;longplay_id=7830">World of Longplays</a>. Mega Man X2 and Mario Kart 64 images from the original episodes. Full credits accompany the videos.</p>
+    </details>
   </section>
   <section id="schedule" aria-labelledby="live-title">
     <div>
