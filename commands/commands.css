@@ -1,0 +1,25 @@
+.commands-page .top nav a[aria-current=page]{color:var(--accent)}
+.cmd-main{max-width:1000px}
+.cmd-intro{padding:clamp(26px,6vw,64px) 0 25px}
+.cmd-intro h1{font-size:clamp(47px,7vw,83px);line-height:.97;margin:0 0 16px}
+.cmd-intro p,.cmd-trivia p{max-width:74ch}
+.cmd-intro .button{margin-top:20px}
+.cmd-trivia{background:#1c1929;border:1px solid #544166;padding:clamp(18px,3vw,30px);border-radius:16px}
+.cmd-main h2{font-size:clamp(29px,4vw,41px);line-height:1.05;margin:0 0 12px}
+.cmd-letters{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:20px 0 10px}
+.cmd-choice,.cmd-copy{background:#ffbf56;color:#1c1022;font:700 15px/1.2 Space,Arial,sans-serif;border:0;border-radius:8px;min-height:44px;cursor:pointer;padding:10px 14px;touch-action:manipulation}
+.cmd-choice{font:800 30px/1 Barlow,Arial,sans-serif;min-height:57px}
+.cmd-choice:hover,.cmd-copy:hover{background:#ffda8c}
+.cmd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmd-group{min-width:0;border:1px solid var(--edge);border-radius:13px;background:#171521;padding:20px}
+.cmd-list{list-style:none;margin:0;padding:0}
+.cmd-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--edge);padding:13px 0}
+.cmd-list li:last-child{border:0}
+.cmd-list li>div{min-width:0}
+.cmd-list code{font:700 17px/1.45 'Courier New',monospace;color:#ffcf7d;overflow-wrap:anywhere;user-select:all}
+.cmd-list p{font-size:14px;line-height:1.5;margin-top:3px}
+.cmd-copy{flex:none;min-width:70px}
+.copy-status{position:sticky;top:0;z-index:2;min-height:0;margin:10px 0;color:#151022;background:#79fce9;padding:8px 12px;border-radius:8px;font-weight:700;max-width:none}
+.copy-status:empty{display:none}
+.commands-page [hidden]{display:none!important}
+@media(max-width:680px){.cmd-grid{grid-template-columns:1fr}.cmd-group{padding:16px}.cmd-intro{padding-top:24px}.commands-page .top nav{flex-wrap:wrap;justify-content:space-between;gap:4px 10px}.commands-page .top nav a{padding:8px 0}.cmd-intro h1{font-size:clamp(44px,12vw,64px)}}
